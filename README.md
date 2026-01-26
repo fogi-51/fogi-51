@@ -5,19 +5,19 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fogi-51" alt="fogi-51" /></a> </p>
 
-- 🔭 I’m currently working on [LM chat-gpt](https://ai.fogi.live)
+- 🔭 I’m currently working on [LM chat-gpt](https://thumbnail.fogi.co.in)
 
 - 🌱 I’m currently learning **LM Model,Python,javaScript,Html,tailwind css,Nodejs,**
 
-- 👯 I’m looking to collaborate on [Multi-Tools](https://tools.fogi.live)
+- 👯 I’m looking to collaborate on [Multi-Tools](https://tool.fogi.co.in)
 
-- 🤝 I’m looking for help with [LLM AI](https://omega.fogi.live)
+- 🤝 I’m looking for help with [LLM AI](https://imagen.fogi.co.in)
 
 - 👨‍💻 All of my projects are available at [https://github.com/fogi-51](https://github.com/fogi-51)
 
 - 📝 I regularly write articles on [https://medium.com/@fogi.entertainment](https://medium.com/@fogi.entertainment)
 
-- 📫 How to reach me **info@fogi.live**
+- 📫 How to reach me **info@fogi.co.in**
 
 - 📄 Know about my experiences [https://portfolio.fogi.live](https://portfolio.fogi.live)
 
