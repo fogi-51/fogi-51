@@ -6,7 +6,7 @@
 
 I build practical AI-powered products, workflow automations, and web experiences.
 
-<a href="https://foge.ovowpp.online"><img src="https://img.shields.io/badge/FOGE_AI_SOLUTIONS-Visit_Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FOGE AI Solutions" /></a>
+<a href="https://ovowpp.online"><img src="https://img.shields.io/badge/FOGE_AI_SOLUTIONS-Visit_Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FOGE AI Solutions" /></a>
 <a href="https://www.linkedin.com/in/mirjahan-ali-44aa072aa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mirjahan.ali@ovowpp.online"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
