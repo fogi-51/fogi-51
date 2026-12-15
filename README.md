@@ -7,6 +7,7 @@
 I build practical AI-powered products, workflow automations, and web experiences.
 
 <a href="https://ovowpp.online"><img src="https://img.shields.io/badge/FOGE_AI_SOLUTIONS-Visit_Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FOGE AI Solutions" /></a>
+<a href="https://mirjahan.ovowpp.online"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/mirjahan-ali-44aa072aa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mirjahan@ovowpp.online"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -36,6 +37,7 @@ I'm an AI developer focused on turning ideas into useful, working software. I en
 
 | Project | What it is |
 | --- | --- |
+| [AGE](https://age.ovowpp.online) | Explore my AGE project |
 | [FOGE AI Builder](https://github.com/fogi-51/fogi-ai-builder) | AI-powered application building project |
 | [FreeLLMAPI](https://github.com/fogi-51/freellmapi) | LLM API platform and integrations |
 | [Awesome n8n Templates](https://github.com/fogi-51/awesome-n8n-templates) | Collection of workflow automation templates |
@@ -60,9 +62,11 @@ I'm an AI developer focused on turning ideas into useful, working software. I en
 
 Have an idea involving AI, automation, or web development? I'm always interested in useful problems and thoughtful collaborations.
 
-- 🌐 Website: [ovowpp.online](https://ovowpp.online)
-- 💼 LinkedIn: [Mirjahan Ali](https://www.linkedin.com/in/mirjahan-ali-44aa072aa)
-- 📧 Email: [mirjahan@ovowpp.online](mailto:mirjahan@ovowpp.online)
+- 🌐 **Website:** [ovowpp.online](https://ovowpp.online)
+- 💼 **Portfolio:** [mirjahan.ovowpp.online](https://mirjahan.ovowpp.online)
+- 🚀 **AGE Project:** [age.ovowpp.online](https://age.ovowpp.online)
+- 💼 **LinkedIn:** [Mirjahan Ali](https://www.linkedin.com/in/mirjahan-ali-44aa072aa)
+- 📧 **Email:** [mirjahan@ovowpp.online](mailto:mirjahan@ovowpp.online)
 
 ---
 
