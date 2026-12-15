@@ -60,7 +60,7 @@ I'm an AI developer focused on turning ideas into useful, working software. I en
 
 Have an idea involving AI, automation, or web development? I'm always interested in useful problems and thoughtful collaborations.
 
-- 🌐 Website: [foge.ovowpp.online](https://foge.ovowpp.online)
+- 🌐 Website: [ovowpp.online](https://ovowpp.online)
 - 💼 LinkedIn: [Mirjahan Ali](https://www.linkedin.com/in/mirjahan-ali-44aa072aa)
 - 📧 Email: [mirjahan.ali@ovowpp.online](mailto:mirjahan.ali@ovowpp.online)
 
