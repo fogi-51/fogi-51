@@ -29,13 +29,56 @@ I work under **FOGE AI SOLUTIONS**, where I explore and develop practical soluti
 - **Full-stack development:** TypeScript, JavaScript, React, Node.js, and application interfaces.
 - **Infrastructure:** Docker, Linux, self-hosted services, and deployment operations.
 
+## Featured Product: MultiChoice
+
+<div align="center">
+
+### [MultiChoice — One Workspace. Everyday Tools.](https://multi.ovowpp.online/)
+
+**A browser-based productivity and utility workspace that brings everyday tools together in one clean, responsive experience.**
+
+<a href="https://multi.ovowpp.online/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-MultiChoice-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Open MultiChoice live app" /></a>
+<img src="https://img.shields.io/badge/15-Browser--based_Tools-0F766E?style=for-the-badge" alt="15 browser-based tools" />
+<img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="React and TypeScript" />
+
+</div>
+
+### What it brings together
+
+| Workspace | Included capabilities |
+| --- | --- |
+| **Productivity** | Quick Notes, Todo List, Pomodoro Timer |
+| **Everyday Utilities** | QR Generator, Color Picker, Unit Converter, Password Generator |
+| **Finance** | Tip Calculator, Loan Calculator, Currency Converter |
+| **Entertainment** | Random Quote, Dice Roller, Coin Flip |
+| **Developer Toolkit** | JSON Formatter, Base64, URL Encoder, UUID Generator, JWT Decoder, Regex Tester |
+| **AI Workspace** | AI Assistant interface powered through a server-side API proxy |
+
+### Product experience
+
+- **One searchable workspace:** Find tools by name, category, or task, with a keyboard shortcut for quick search.
+- **Personal workspace:** Keep favorites, recently used tools, and theme preferences in the current browser.
+- **Responsive interface:** Designed for desktop and mobile use.
+- **Privacy-aware utility design:** Local-first tools such as notes, todos, and password generation run in the browser; external API-powered features are identified in the product documentation.
+- **Installable app shell:** Includes service-worker caching for previously loaded app assets. Some tools still require an internet connection.
+
+### Built with
+
+`React 18` · `TypeScript` · `Vite` · `Tailwind CSS` · `shadcn/ui` · `React Router` · `TanStack Query` · `Lucide`
+
+**My role:** Product concept, frontend engineering, tool integration, UI implementation, and deployment workflow.
+
+> MultiChoice is an actively evolving product. Explore the live experience: **[multi.ovowpp.online](https://multi.ovowpp.online/)**.
+
+---
+
 ## Selected Engineering Work
 
 A selection of projects and technical work across AI applications, automation, and backend systems.
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| **YouTube Automation Factory** | AI-assisted video production pipeline, review gates, media assembly, SEO workflows, and publishing operations. | [Repository](https://github.com/fogi-51/Youtube-Automation) |
+| **MultiChoice** | Browser-based productivity and utility workspace with 15 tools, personal workspace features, and an AI assistant interface. | [Live app](https://multi.ovowpp.online/) |\n| **YouTube Automation Factory** | AI-assisted video production pipeline, review gates, media assembly, SEO workflows, and publishing operations. | [Repository](https://github.com/fogi-51/Youtube-Automation) |
 | **FreeLLMAPI** | OpenAI-compatible LLM gateway work involving provider integrations, model routing, and self-hosted API access. | [Repository](https://github.com/fogi-51/freellmapi) |
 | **OpenWA** | WhatsApp API gateway ecosystem: REST APIs, multi-session workflows, webhooks, and Docker-based deployment. | [Repository](https://github.com/fogi-51/OpenWA) |
 | **AGE** | Product and application work. | [Live project](https://age.ovowpp.online) |
