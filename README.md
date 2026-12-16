@@ -10,6 +10,7 @@
   <a href="https://mirjahan.ovowpp.online"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-111827?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://ovowpp.online"><img src="https://img.shields.io/badge/FOGE_AI_SOLUTIONS-Website-4F46E5?style=for-the-badge" alt="FOGE AI Solutions" /></a>
   <a href="https://www.linkedin.com/in/mirjahan-ali-44aa072aa"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ko-fi.com/fogeio"><img src="https://img.shields.io/badge/KO--FI-Support_My_Work-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" /></a>
   <a href="mailto:mirjahan@ovowpp.online"><img src="https://img.shields.io/badge/EMAIL-Contact-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -113,6 +114,24 @@ A selection of projects and technical work across AI applications, automation, a
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=fogi-51&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </div>
+
+## Support My Work
+
+<div align="center">
+
+### Help Fuel Independent Innovation ☕
+
+I build AI-powered tools, automation systems, and open-source projects through **FOGE AI SOLUTIONS**. If my work, experiments, or shared projects are useful to you, consider supporting the journey.
+
+<a href="https://ko-fi.com/fogeio"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support_on_Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Mirjahan Ali on Ko-fi" /></a>
+
+<sub>Every contribution helps with development resources, AI API costs, hosting, and building useful tools for the community.</sub>
+
+**[ko-fi.com/fogeio](https://ko-fi.com/fogeio)**
+
+</div>
+
+---
 
 ## Let's Build Something Useful
 
